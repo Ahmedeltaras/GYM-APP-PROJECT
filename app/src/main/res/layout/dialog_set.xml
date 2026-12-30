@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+    <EditText android:id="@+id/etExercise" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" android:hint="Exercise (e.g. Incline press)" android:inputType="textCapSentences" android:importantForAutofill="no" />
+    <EditText android:id="@+id/etKg" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" android:hint="Weight (kg)" android:inputType="numberDecimal" android:importantForAutofill="no" />
+    <EditText android:id="@+id/etReps" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" android:hint="Reps" android:inputType="number" android:importantForAutofill="no" />
+    <TextView android:id="@+id/tvLast" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp" />
+</LinearLayout>
